@@ -26,4 +26,3 @@ function computeSum(){
     }
 }
 
-console.log(computeSum());
