@@ -25,4 +25,3 @@ function computeSum(){
         return null;
     }
 }
-
