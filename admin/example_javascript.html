@@ -152,13 +152,52 @@
     <div id="layoutSidenav_nav">
       <nav class="sb-sidenav accordion sb-sidenav-dark" id="sidenavAccordion">
         <div class="sb-sidenav-menu">
-          <div class="nav">
-            <div class="sb-sidenav-menu-heading">Main</div>
-            <a class="nav-link" href="dashboard.html"><div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>Dashboard</a>
-            <div class="sb-sidenav-menu-heading">Learning</div>
-            <a class="nav-link active" href="javascript-guide.html"><div class="sb-nav-link-icon"><i class="fab fa-js"></i></div>JavaScript Guide</a>
-          </div>
-        </div>
+           <div class="nav">
+                            <div class="sb-sidenav-menu-heading">Main</div>
+                            <a class="nav-link" href="dashboard.html">
+                                <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>
+                                Dashboard
+                            </a>
+                            <div class="sb-sidenav-menu-heading">Academic</div>
+                            <a class="nav-link" href="students.html">
+                                <div class="sb-nav-link-icon"><i class="fas fa-graduation-cap"></i></div>
+                                Students
+                            </a>
+                            <a class="nav-link" href="faculty.html">
+                                <div class="sb-nav-link-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                                Faculty
+                            </a>
+                            <a class="nav-link" href="courses.html">
+                                <div class="sb-nav-link-icon"><i class="fas fa-book"></i></div>
+                                Courses
+                            </a>
+                            <!-- <div class="sb-sidenav-menu-heading">Administration</div>
+                            <a class="nav-link" href="example.html">
+                                <div class="sb-nav-link-icon"><i class="fas fa-calendar"></i></div>
+                                Events
+                            </a>
+                            <a class="nav-link" href="#">
+                                <div class="sb-nav-link-icon"><i class="fas fa-bullhorn"></i></div>
+                                Announcements
+                            </a> -->
+                             <div class="sb-sidenav-menu-heading">Learning</div>
+                            <a class="nav-link active" href="javascript-guide.html">
+                                <div class="sb-nav-link-icon"><i class="fab fa-js"></i></div>
+                                JavaScript Guide
+                            </a>
+                             <a class="nav-link active" href="javascript-playground.html">
+                                <div class="sb-nav-link-icon"><i class="fas fa-code"></i></div>
+                                JavaScript Playground
+                            </a>
+                            <div class="sb-sidenav-menu-heading">BSIS STUDENTS</div>
+                            <a class="nav-link" href="#">
+                                <div class="sb-nav-link-icon"><i class="fas fa-user-graduate"></i></div>
+                                Student Portal
+                            </a>
+                            <a class="nav-link" href="example_javascript.html">
+                                <div class="sb-nav-link-icon"><i class="fas fa-user-graduate"></i></div>
+                                INTRO TO JAVASRIPT
+                            </a>
         <div class="sb-sidenav-footer"><div class="small">Logged in as:</div>Administrator</div>
       </nav>
     </div>
@@ -190,26 +229,100 @@
 
             <!-- Button & Checkboxradio -->
             <div class="widget">
-              <h3>Button & Checkboxradio</h3>
-              <button id="button">Regular Button</button>
+              <h1>Checkbox and radio button widgets</h1>
+            
+              <h2>Radio Group</h2>
               <fieldset>
-                <legend>Choose a pet:</legend>
-                <input type="checkbox" id="dog"><label for="dog">Dog</label>
-                <input type="checkbox" id="cat"><label for="cat">Cat</label>
-                <input type="checkbox" id="bird"><label for="bird">Bird</label>
+                <legend>Select a Location: </legend>
+                <label for="radio-1">New York</label>
+                <input type="radio" name="radio-1" id="radio-1">
+                <label for="radio-2">Paris</label>
+                <input type="radio" name="radio-1" id="radio-2">
+                <label for="radio-3">London</label>
+                <input type="radio" name="radio-1" id="radio-3">
+              </fieldset>
+            
+              <h2>Checkbox</h2>
+              <fieldset>
+                <legend>Hotel Ratings: </legend>
+                <label for="checkbox-1">2 Star</label>
+                <input type="checkbox" name="checkbox-1" id="checkbox-1">
+                <label for="checkbox-2">3 Star</label>
+                <input type="checkbox" name="checkbox-2" id="checkbox-2">
+                <label for="checkbox-3">4 Star</label>
+                <input type="checkbox" name="checkbox-3" id="checkbox-3">
+                <label for="checkbox-4">5 Star</label>
+                <input type="checkbox" name="checkbox-4" id="checkbox-4">
+              </fieldset>
+            
+              <h2>Checkbox nested in label</h2>
+              <fieldset>
+                <legend>Bed Type: </legend>
+                <label for="checkbox-nested-1">2 Double
+                  <input type="checkbox" name="checkbox-nested-1" id="checkbox-nested-1">
+                </label>
+                <label for="checkbox-nested-2">2 Queen
+                  <input type="checkbox" name="checkbox-nested-2" id="checkbox-nested-2">
+                </label>
+                <label for="checkbox-nested-3">1 Queen
+                  <input type="checkbox" name="checkbox-nested-3" id="checkbox-nested-3">
+                </label>
+                <label for="checkbox-nested-4">1 King
+                  <input type="checkbox" name="checkbox-nested-4" id="checkbox-nested-4">
+                </label>
               </fieldset>
             </div>
 
             <!-- Controlgroup -->
-            <div class="widget">
-              <h3>Controlgroup</h3>
-              <div id="controlgroup">
-                <select id="car-type">
-                  <option>Compact</option><option>Sedan</option><option>SUV</option>
-                </select>
-                <input type="text" placeholder="Your name">
-                <button>Book</button>
-              </div>
+           <div class="widget">
+              <h1>Controlgroup</h1>
+              <fieldset>
+                <legend>Rental Car</legend>
+                <div class="controlgroup">
+                  <select id="car-type">
+                    <option>Compact car</option>
+                    <option>Midsize car</option>
+                    <option>Full size car</option>
+                    <option>SUV</option>
+                    <option>Luxury</option>
+                    <option>Truck</option>
+                    <option>Van</option>
+                  </select>
+                  <label for="transmission-standard">Standard</label>
+                  <input type="radio" name="transmission" id="transmission-standard">
+                  <label for="transmission-automatic">Automatic</label>
+                  <input type="radio" name="transmission" id="transmission-automatic">
+                  <label for="insurance">Insurance</label>
+                  <input type="checkbox" name="insurance" id="insurance">
+                  <label for="horizontal-spinner" class="ui-controlgroup-label"># of cars</label>
+                  <input id="horizontal-spinner" class="ui-spinner-input">
+                  <button>Book Now!</button>
+                </div>
+              </fieldset>
+              <br>
+              <fieldset>
+                <legend>Rental Car</legend>
+                <div class="controlgroup-vertical">
+                  <select>
+                    <option>Compact car</option>
+                    <option>Midsize car</option>
+                    <option>Full size car</option>
+                    <option>SUV</option>
+                    <option>Luxury</option>
+                    <option>Truck</option>
+                    <option>Van</option>
+                  </select>
+                  <label for="transmission-standard-v">Standard</label>
+                  <input type="radio" name="transmission-v" id="transmission-standard-v">
+                  <label for="transmission-automatic-v">Automatic</label>
+                  <input type="radio" name="transmission-v" id="transmission-automatic-v">
+                  <label for="insurance-v">Insurance</label>
+                  <input type="checkbox" name="insurance" id="insurance-v">
+                  <label for="vertical-spinner" class="ui-controlgroup-label"># of cars</label>
+                  <input id="vertical-spinner" class="ui-spinner-input">
+                  <button id="book">Book Now!</button>
+                </div>
+              </fieldset>
             </div>
 
             <!-- Datepicker -->
@@ -219,10 +332,8 @@
             </div>
 
             <!-- Dialog -->
-            <div class="widget">
-              <h3>Dialog</h3>
-              <button id="open-dialog">Open Dialog</button>
-              <div id="dialog" title="Example Dialog"><p>This is a sample dialog box.</p></div>
+            <div id="dialog" title="Basic dialog">
+              <p>This is the default dialog which is useful for displaying information. The dialog window can be moved, resized and closed with the 'x' icon.</p>
             </div>
 
             <!-- Menu -->
@@ -246,10 +357,67 @@
 
             <!-- Selectmenu -->
             <div class="widget">
-              <h3>Selectmenu</h3>
-              <select id="selectmenu">
-                <option>Apple</option><option>Banana</option><option>Cherry</option>
-              </select>
+ 
+            <form action="#">
+            
+              <fieldset>
+                <label for="speed">Select a speed</label>
+                <select name="speed" id="speed">
+                  <option>Slower</option>
+                  <option>Slow</option>
+                  <option selected="selected">Medium</option>
+                  <option>Fast</option>
+                  <option>Faster</option>
+                </select>
+            
+                <label for="files">Select a file</label>
+                <select name="files" id="files">
+                  <optgroup label="Scripts">
+                    <option value="jquery">jQuery.js</option>
+                    <option value="jqueryui">ui.jQuery.js</option>
+                  </optgroup>
+                  <optgroup label="Other files">
+                    <option value="somefile">Some unknown file</option>
+                    <option value="someotherfile">Some other file with a very long option text</option>
+                  </optgroup>
+                </select>
+            
+                <label for="number">Select a number</label>
+                <select name="number" id="number">
+                  <option>1</option>
+                  <option selected="selected">2</option>
+                  <option>3</option>
+                  <option>4</option>
+                  <option>5</option>
+                  <option>6</option>
+                  <option>7</option>
+                  <option>8</option>
+                  <option>9</option>
+                  <option>10</option>
+                  <option>11</option>
+                  <option>12</option>
+                  <option>13</option>
+                  <option>14</option>
+                  <option>15</option>
+                  <option>16</option>
+                  <option>17</option>
+                  <option>18</option>
+                  <option>19</option>
+                </select>
+            
+                <label for="salutation">Select a title</label>
+                <select name="salutation" id="salutation">
+                  <option disabled="" selected="">Please pick one</option>
+                  <option>Mr.</option>
+                  <option>Mrs.</option>
+                  <option>Dr.</option>
+                  <option>Prof.</option>
+                  <option>Other</option>
+                </select>
+              </fieldset>
+            
+            </form>
+            
             </div>
 
             <!-- Slider -->
@@ -261,8 +429,20 @@
 
             <!-- Spinner -->
             <div class="widget">
-              <h3>Spinner</h3>
-              <input id="spinner" name="value">
+              <p>
+                <label for="spinner">Select a value:</label>
+                <input id="spinner" name="value">
+              </p>
+              
+              <p>
+                <button id="disable">Toggle disable/enable</button>
+                <button id="destroy">Toggle widget</button>
+              </p>
+              
+              <p>
+                <button id="getvalue">Get value</button>
+                <button id="setvalue">Set value to 5</button>
+              </p>
             </div>
 
             <!-- Tabs -->
@@ -326,14 +506,27 @@
     $(function() {
       $("#accordion").accordion();
       $("#autocomplete").autocomplete({ source: ["HTML","CSS","JavaScript","Python","PHP","Java","C++","Ruby","Swift"] });
-      $("#button").button();
-      $("input[type='checkbox']").checkboxradio();
-      $("#controlgroup").controlgroup();
+      $( function() {
+    $( "input" ).checkboxradio();
+  } );
+    
+      $( function() {
+        $( ".controlgroup" ).controlgroup()
+        $( ".controlgroup-vertical" ).controlgroup({
+          "direction": "vertical"
+        });
+      } );
+  
       $("#datepicker").datepicker();
-      $("#dialog").dialog({ autoOpen:false, modal:true, buttons:{OK:function(){$(this).dialog("close");}} });
-      $("#open-dialog").button().on("click", ()=>$("#dialog").dialog("open"));
+      $( function() {
+    $( "#dialog" ).dialog();
+  } );
       $("#menu").menu();
-      $("#progressbar").progressbar({ value: 0 });
+       $( function() {
+    $( "#progressbar" ).progressbar({
+      value: 37
+    });
+  } );
       $("#startProgress").click(function(){
         let val=0; const interval=setInterval(function(){
           val+=10; $("#progressbar").progressbar("value",val);
@@ -341,7 +534,34 @@
         },500);
       });
       $("#selectmenu").selectmenu();
-      $("#slider").slider({ value:50, slide:(e,ui)=>$("#slider-value").text(ui.value) });
+     
+  $( function() {
+    var spinner = $( "#spinner" ).spinner();
+ 
+    $( "#disable" ).on( "click", function() {
+      if ( spinner.spinner( "option", "disabled" ) ) {
+        spinner.spinner( "enable" );
+      } else {
+        spinner.spinner( "disable" );
+      }
+    });
+    $( "#destroy" ).on( "click", function() {
+      if ( spinner.spinner( "instance" ) ) {
+        spinner.spinner( "destroy" );
+      } else {
+        spinner.spinner();
+      }
+    });
+    $( "#getvalue" ).on( "click", function() {
+      alert( spinner.spinner( "value" ) );
+    });
+    $( "#setvalue" ).on( "click", function() {
+      spinner.spinner( "value", 5 );
+    });
+ 
+    $( "button" ).button();
+  } );
+
       $("#spinner").spinner();
       $("#tabs").tabs();
       $(document).tooltip();
